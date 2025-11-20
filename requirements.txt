@@ -1,0 +1,9 @@
+# core api
+fastapi
+uvicorn
+
+#data validation
+pydantic
+
+#tests
+pytest
